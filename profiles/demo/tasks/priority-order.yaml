@@ -1,0 +1,10 @@
+title: Fix the order of tasks with equal priority
+kind: fix
+description: >-
+  With the task queue ordered from high to low priority, sort tasks of equal
+  priority by ascending task ID. Apply the same rule to the web page and JSON API.
+criteria:
+  - id: priority-groups
+    text: High-priority tasks appear before medium-priority tasks, followed by low-priority tasks, in the web page and JSON API.
+  - id: task-id-tiebreak
+    text: Tasks of equal priority appear in ascending task ID order in the web page and JSON API. In the demo, TASK-101 appears before TASK-104.

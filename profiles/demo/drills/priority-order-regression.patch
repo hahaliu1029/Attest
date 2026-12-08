@@ -1,0 +1,12 @@
+diff --git a/demo_app.py b/demo_app.py
+--- a/demo_app.py
++++ b/demo_app.py
+@@ -17,7 +17,7 @@
+ 
+ 
+ def ordered_tasks():
+-    return sorted(TASKS, key=lambda task: PRIORITY_ORDER[task["priority"]])
++    return sorted(TASKS, key=lambda task: (-PRIORITY_ORDER[task["priority"]], task["id"]))
+ 
+ 
+ def task_page():

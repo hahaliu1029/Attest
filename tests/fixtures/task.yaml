@@ -1,0 +1,7 @@
+title: Open the catalog
+description: Verify the catalog against the example shop's seeded items.
+criteria:
+  - id: list-loads
+    text: Open the catalog and observe the seeded items.
+  - id: list-filters
+    text: Apply a category filter and see only the items in that category.

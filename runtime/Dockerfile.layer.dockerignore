@@ -1,0 +1,8 @@
+*
+!app/
+!app/**
+!requirements.txt
+!main.py
+!supervisord.conf
+**/__pycache__/
+**/*.pyc

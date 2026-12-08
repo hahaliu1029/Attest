@@ -1,0 +1,4 @@
+$ curl -sS http://127.0.0.1:8000/api/tasks; echo; curl -sS -o /dev/null -w '%{http_code}\n' http://127.0.0.1:8000/api/tasks
+[exit code 0]
+[{"id": "TASK-102", "title": "Refresh test data", "priority": "low"}, {"id": "TASK-103", "title": "Review the weekly report", "priority": "medium"}, {"id": "TASK-101", "title": "Investigate a failed import", "priority": "high"}, {"id": "TASK-104", "title": "Restore export jobs", "priority": "high"}]
+200

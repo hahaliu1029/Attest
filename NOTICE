@@ -1,0 +1,38 @@
+Attest
+Copyright 2026 hahaliu1029 (Attest original code)
+
+Actus sandbox runtime
+Portions of runtime/ are derived from Actus, copyright 2025 Actus Contributors,
+under the Apache License, Version 2.0. See LICENSE. The Attest adaptations include
+process shutdown in runtime/app/services/shell.py and service configuration in
+runtime/supervisord.conf.
+
+e2e exploration planner
+Copyright 2026 TesterArmy, Inc.
+This product includes software developed at TesterArmy, Inc. (https://e2e.com).
+Attest adapted two change-planning rules in attest/agent.py from the
+Apache-2.0-licensed e2e project. See LICENSE.
+Source: https://github.com/e2e-inc/e2e/blob/main/packages/e2e/src/explore/plan.ts
+
+noVNC
+attest/static/novnc/ contains a subset of the noVNC v1.5.0 source
+distribution, copyright The noVNC Authors and the individual authors listed in
+the source. Attest reworded a comment in core/input/fixedkeys.js. The core
+library is under the Mozilla Public License, Version 2.0,
+with file-specific notices, including the BSD-style terms in core/crypto/des.js.
+The included pako sources are under the MIT License. See
+attest/static/novnc/LICENSE.txt, AUTHORS, docs/LICENSE.MPL-2.0, and
+vendor/pako/LICENSE in that directory.
+Source: https://github.com/novnc/noVNC/tree/v1.5.0
+
+IBM Plex
+attest/static/fonts/ contains IBM Plex Mono, IBM Plex Sans, and IBM Plex Sans
+Condensed webfonts, copyright 2017 IBM Corp., under the SIL Open Font License,
+Version 1.1. See attest/static/fonts/OFL.txt.
+Upstream: https://github.com/IBM/plex
+
+The bundled fonts match the following Fontsource releases byte for byte. The
+package files are files/<family>-latin-<weight>-normal.woff2.
+  IBM Plex Mono:           https://www.npmjs.com/package/@fontsource/ibm-plex-mono/v/5.3.0
+  IBM Plex Sans:           https://www.npmjs.com/package/@fontsource/ibm-plex-sans/v/5.3.1
+  IBM Plex Sans Condensed: https://www.npmjs.com/package/@fontsource/ibm-plex-sans-condensed/v/5.3.1

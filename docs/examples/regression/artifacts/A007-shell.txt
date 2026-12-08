@@ -1,0 +1,6 @@
+$ curl -sS http://127.0.0.1:8000/ | grep -o '<tr><td>TASK-[0-9]*</td><td>[^<]*</td><td>[^<]*</td></tr>'
+[exit code 0]
+<tr><td>TASK-102</td><td>Refresh test data</td><td>Low</td></tr>
+<tr><td>TASK-103</td><td>Review the weekly report</td><td>Medium</td></tr>
+<tr><td>TASK-101</td><td>Investigate a failed import</td><td>High</td></tr>
+<tr><td>TASK-104</td><td>Restore export jobs</td><td>High</td></tr>

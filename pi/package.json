@@ -1,0 +1,9 @@
+{
+  "name": "attest-pi",
+  "private": true,
+  "description": "The pi agent runtime and the extension that exposes Attest's tools to it.",
+  "type": "module",
+  "dependencies": {
+    "@earendil-works/pi-coding-agent": "1.6.0"
+  }
+}

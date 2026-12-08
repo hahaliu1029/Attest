@@ -1,0 +1,10 @@
+$ grep -n "ordered_tasks\|task_page\|response_for\|do_GET" /opt/demo/demo_app.py
+[exit code 0]
+19:def ordered_tasks():
+23:def task_page():
+27:        for task in ordered_tasks()
+57:def response_for(path):
+59:        return HTTPStatus.OK, "text/html; charset=utf-8", task_page()
+61:        return HTTPStatus.OK, "application/json", json.dumps(ordered_tasks()).encode("utf-8")
+68:    def do_GET(self):
+69:        status, content_type, body = response_for(urlsplit(self.path).path)

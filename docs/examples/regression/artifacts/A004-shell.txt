@@ -1,0 +1,7 @@
+$ grep -n "ordered_tasks" /opt/demo/demo_app.py; echo '---'; ps aux | grep -i demo_app | grep -v grep
+[exit code 0]
+19:def ordered_tasks():
+27:        for task in ordered_tasks()
+61:        return HTTPStatus.OK, "application/json", json.dumps(ordered_tasks()).encode("utf-8")
+---
+ubuntu     151  0.0  0.2 101280 20120 ?        S    06:22   0:00 /usr/local/bin/python -B /opt/demo/demo_app.py

@@ -1,0 +1,19 @@
+name: demo
+container:
+  image: attest/demo-base:latest
+  chrome_args: ""
+health:
+  command: sh /etc/attest/healthcheck.sh
+  timeout_seconds: 60
+  interval_seconds: 1
+update:
+  source_dir: /opt/demo
+  rules:
+    - name: restart-demo
+      paths: [demo_app.py]
+      run: supervisorctl -c /sandbox/supervisord.conf restart demo
+      timeout_seconds: 30
+knowledge_file: knowledge.md
+areas:
+  - name: Task queue
+    summary: A read-only queue of synthetic tasks with a browser view and a JSON API.

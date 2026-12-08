@@ -1,0 +1,5 @@
+$ ps aux | grep -i demo; ss -tlnp 2>/dev/null | grep 8000 || netstat -tlnp 2>/dev/null | grep 8000
+[exit code 1]
+ubuntu     151  0.0  0.2 101280 20048 ?        S    06:20   0:00 /usr/local/bin/python -B /opt/demo/demo_app.py
+root       220  0.0  0.0   4196  2928 ?        Ss   06:22   0:00 /bin/bash -c ps aux | grep -i demo; ss -tlnp 2>/dev/null | grep 8000 || netstat -tlnp 2>/dev/null | grep 8000
+root       222  0.0  0.0   3504  1816 ?        S    06:22   0:00 grep -i demo

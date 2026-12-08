@@ -1,0 +1,13 @@
+$ diff -u /tmp/attest-before/demo_app.py /opt/demo/demo_app.py
+[exit code 1]
+--- /tmp/attest-before/demo_app.py	2026-12-08 05:47:12.896372957 +0000
++++ /opt/demo/demo_app.py	2026-12-08 06:20:49.397317005 +0000
+@@ -17,7 +17,7 @@
+ 
+ 
+ def ordered_tasks():
+-    return sorted(TASKS, key=lambda task: PRIORITY_ORDER[task["priority"]])
++    return sorted(TASKS, key=lambda task: (PRIORITY_ORDER[task["priority"]], task["id"]))
+ 
+ 
+ def task_page():

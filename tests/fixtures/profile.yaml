@@ -1,0 +1,32 @@
+name: example-shop
+container:
+  image: example/shop-test:local
+health:
+  command: curl --fail --silent http://127.0.0.1:8081/health
+knowledge_file: knowledge.md
+login:
+  url: http://127.0.0.1:8081/login
+  username: "#username"
+  password: "#password"
+  submit: "button[type=submit]"
+  landed: /account
+areas:
+  - name: catalog
+    summary: The catalog, its filters, and item details.
+  - name: orders
+    summary: The cart and order history.
+  - name: accounts
+    summary: Signing in and editing an account.
+update:
+  source_dir: /opt/src
+  rules:
+    - name: api
+      paths: ["api/*"]
+      run: /etc/attest/update/api.sh
+    - name: frontend
+      paths: ["frontend/src/*"]
+      run: /etc/attest/update/frontend.sh
+  after: /etc/attest/update/restart.sh
+  ignore: ["*.md"]
+  intent: ["docs/design/*.md"]
+  tests: ["api/*_test.go", "frontend/src/*.test.jsx"]

@@ -1,0 +1,9 @@
+$ cd /tmp/attest-before && python3 -c "
+import demo_app_before if False else None
+" 2>/dev/null; cp /tmp/attest-before/demo_app.py /tmp/before_check.py && python3 -c "
+import sys; sys.path.insert(0, '/tmp')
+import before_check as b
+print('OLD (before-change) order:', [t['id'] + '/' + t['priority'] for t in b.ordered_tasks()])
+"
+[exit code 0]
+OLD (before-change) order: ['TASK-104/high', 'TASK-101/high', 'TASK-103/medium', 'TASK-102/low']

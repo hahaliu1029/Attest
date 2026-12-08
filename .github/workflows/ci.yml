@@ -1,0 +1,27 @@
+name: CI
+
+on: [push, pull_request]
+
+permissions:
+  contents: read
+
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: astral-sh/setup-uv@v5
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - run: uv sync --locked
+      - run: npm ci --no-audit --no-fund
+        working-directory: pi
+      - run: uv run --no-sync pytest
+      - run: uv run --no-sync python -m unittest discover -s profiles/demo/tests
+      - run: uv run --no-sync attest check-profile profiles/demo/profile.yaml --task profiles/demo/tasks/priority-order.yaml

@@ -1,0 +1,9 @@
+$ curl -s -i http://127.0.0.1:8000/api/tasks
+[exit code 0]
+HTTP/1.0 200 OK
+Server: BaseHTTP/0.6 Python/3.12.16
+Date: Tue, 08 Dec 2026 06:22:10 GMT
+Content-Type: application/json
+Content-Length: 300
+
+[{"id": "TASK-101", "title": "Investigate a failed import", "priority": "high"}, {"id": "TASK-104", "title": "Restore export jobs", "priority": "high"}, {"id": "TASK-103", "title": "Review the weekly report", "priority": "medium"}, {"id": "TASK-102", "title": "Refresh test data", "priority": "low"}]

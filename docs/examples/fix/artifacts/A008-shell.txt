@@ -1,0 +1,4 @@
+$ curl -s -o /dev/null -w "/healthz: %{http_code}\n" http://127.0.0.1:8000/healthz; curl -s -o /dev/null -w "/nope: %{http_code}\n" http://127.0.0.1:8000/nope
+[exit code 0]
+/healthz: 200
+/nope: 404

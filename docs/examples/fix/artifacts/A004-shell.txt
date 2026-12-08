@@ -1,0 +1,10 @@
+$ cd /tmp/attest-before && python3 -c "
+import importlib.util
+spec = importlib.util.spec_from_file_location('before_app', '/tmp/attest-before/demo_app.py')
+m = importlib.util.module_from_spec(spec); spec.loader.exec_module(m)
+print('stored TASKS order:', [t['id'] + '/' + t['priority'] for t in m.TASKS])
+print('BEFORE-code ordered_tasks:', [(t['id'], t['priority']) for t in m.ordered_tasks()])
+"
+[exit code 0]
+stored TASKS order: ['TASK-104/high', 'TASK-102/low', 'TASK-101/high', 'TASK-103/medium']
+BEFORE-code ordered_tasks: [('TASK-104', 'high'), ('TASK-101', 'high'), ('TASK-103', 'medium'), ('TASK-102', 'low')]
