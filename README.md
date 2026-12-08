@@ -7,6 +7,8 @@ applies the change, and asks a model to verify it against the acceptance criteri
 can exercise the UI and API and inspect logs or the database. Attest records the checks and
 links the verdict to evidence.
 
+[Watch the project introduction (Chinese, MP4)](docs/examples/video_v1.mp4)
+
 ## Try the demo
 
 Use Python 3.12 or newer, [uv](https://docs.astral.sh/uv/), Node.js 22.19 or newer, a running

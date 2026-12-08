@@ -4,6 +4,8 @@
 
 Attest 在独立的 Docker 容器中验证代码改动。每次运行时，Attest 从产品镜像启动容器、应用改动，再让模型按验收标准检查产品。模型可以操作页面、调用 API、查询数据库和日志。Attest 会记录检查结果，报告中的结论可以追溯到证据。
 
+[观看中文项目介绍（MP4）](docs/examples/video_v1.mp4)
+
 ## 运行演示
 
 准备 Python 3.12 或更新版本、[uv](https://docs.astral.sh/uv/)、Node.js 22.19 或更新版本，以及正在运行的 Docker Engine 或 Docker Desktop。你还需要一个支持工具调用的 OpenAI 兼容模型。
