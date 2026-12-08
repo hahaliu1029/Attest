@@ -1,5 +1,7 @@
 # Attest
 
+English | [简体中文](README.zh-CN.md)
+
 Attest checks a code change in a disposable Docker container. It starts from a product image,
 applies the change, and asks a model to verify it against the acceptance criteria. The model
 can exercise the UI and API and inspect logs or the database. Attest records the checks and
